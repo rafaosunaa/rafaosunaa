@@ -1,31 +1,31 @@
-# 💫 About Me:
-👨‍💻 Higher Technician in Network Operating Systems Administration:
+# Rafael Osuna Ventura
 
-I am passionate about technology and have a strong foundation in network systems and operating systems. My background as a Higher Technician has equipped me with practical skills in managing and troubleshooting network infrastructures.
+![Ingeniería informática · ASIR · Universidad de Jaén](docs/images/tecnologias.svg)
 
-🎓 Currently studying Computer Engineering at UJA:
+Soy técnico superior en Administración de Sistemas Informáticos en Red y estudio Ingeniería Informática en la Universidad de Jaén. Me interesa cómo se comporta el software cuando tiene que interpretar una señal, elegir una ruta o responder a una persona.
 
-As I pursue my degree in Computer Engineering at the University of Jaén (UJA), I am deepening my knowledge in various areas, including software development, algorithms, and systems design. I enjoy engaging with complex problems and finding innovative solutions.
+![Portada del portfolio web en escritorio](docs/images/portfolio.png)
 
-🚀 I love to share my personal projects here!
+## Proyectos seleccionados
 
-I strive to continuously learn and grow by working on personal projects that allow me to apply my skills and explore new technologies. Whether it's web development, automation scripts, or contributing to open-source projects, I enjoy showcasing my work and sharing my learning journey with the community.
+| Proyecto | Qué puedes explorar |
+|:---|:---|
+| [Robótica · Packet Delivery](https://github.com/rafaosunaa/LegoEv3-FollowRoute-DeliverPackages) | Del mapa a las ruedas. Una búsqueda en anchura planifica el recorrido y un EV3 lo ejecuta con sensores, motores y mensajería MQTT. |
+| [Automatización · Smart Greenhouse](https://github.com/rafaosunaa/Automated-Greenhouse-Project) | Una maqueta Arduino convierte lecturas de temperatura, humedad y luz en decisiones de control y datos por puerto serie. |
+| [Inteligencia artificial · Conecta 4](https://github.com/rafaosunaa/IA-Player-for-Line-Up-4) | Un tablero para estudiar cómo cambian las decisiones entre un rival aleatorio y una búsqueda minimax con poda alfa-beta. |
+| [Gráficos · Sistema solar](https://github.com/rafaosunaa/Solar-System-Explorer-OpenGL) | Órbitas, cámaras y un satélite articulado para explorar transformaciones jerárquicas en C++ y OpenGL. |
+| [Infraestructura · Redes](https://github.com/rafaosunaa/Network-Planning-and-Administration-ASIR) | Del plano de tres plantas a la configuración lógica de switches. Cableado estructurado, cobertura inalámbrica y prácticas de VLAN. |
+| [Web · Mi escritorio interactivo](https://github.com/rafaosunaa/rafaosunaa.github.io) | React, TypeScript y SVG dan forma a una colección de proyectos navegable por categoría, búsqueda y ventanas. |
 
-Feel free to connect with me, collaborate on projects, or reach out if you have any questions!
+En mi [portfolio interactivo](https://rafaosunaa.github.io/) puedes explorar proyectos, consultar mi trayectoria y acceder a las opciones de contacto. Si prefieres ir directamente al código, los enlaces de la tabla abren cada repositorio.
 
+## Cómo trabajo
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-osuna-ventura-920b71319/)
+En el robot de reparto la pregunta es qué camino requiere menos pasos. En Conecta 4, cada decisión depende de cómo responderá el rival. Los dos proyectos parten de una representación discreta del problema y necesitan estrategias de búsqueda distintas.
 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)  ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rafaosunaa&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=rafaosunaa&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rafaosunaa&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=rafaosunaa&icon=1&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```mermaid
+flowchart LR
+    A["Observar"] --> B["Modelar"]
+    B --> C["Programar"]
+    C --> D["Comprobar"]
+```
